@@ -1,0 +1,7 @@
+{
+  "model": "SVM",
+  "accuracy": 0.7013,
+  "error_rate": 0.2987,
+  "correct": 526,
+  "total": 750
+}

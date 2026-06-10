@@ -1,0 +1,8 @@
+{
+  "model": "Neural Network",
+  "accuracy": 0.6853,
+  "error_rate": 0.3147,
+  "correct": 514,
+  "total": 750,
+  "epochs_trained": 15
+}

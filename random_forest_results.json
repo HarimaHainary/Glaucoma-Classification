@@ -1,0 +1,7 @@
+{
+  "model": "Random Forest",
+  "accuracy": 0.6907,
+  "error_rate": 0.3093,
+  "correct": 518,
+  "total": 750
+}
